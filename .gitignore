@@ -1,0 +1,6 @@
+*.test
+*.exe
+coverage.out
+.tools/
+.vscode/
+dist/
